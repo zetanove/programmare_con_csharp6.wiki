@@ -1,5 +1,5 @@
 
-[Libro](http://amzn.to/29RId87/)
+[Pagina del libro su amazon](http://amzn.to/29RId87/)
 
 ![](http://www.antoniopelleriti.it/IMAGES%2f2016%2f04%2fCover_Prog_C6_400_RGB_72.jpg.jpgx)
 
