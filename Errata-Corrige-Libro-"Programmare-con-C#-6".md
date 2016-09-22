@@ -1,0 +1,30 @@
+# Errata Corrige e precisazioni
+
+In questa sezione sono riportate delle correzioni sulle varie parti del libro o precisazioni ove si rendessero necessarie.
+
+Ringrazio tutti i lettori che hanno segnalato gli errori, o che mi hanno inviato i loro suggerimenti e critiche, via mail o sulla pagina facebook dedicata al libro [https://www.facebook.com/programmare.con.csharp](https://www.facebook.com/programmare.con.csharp).
+
+
+
+## Capitolo 2
+pagina 87, nome tipo
+Nella tabella 2.5, il nome del tipo System.Booleano è errato. Correggere in:
+
+`System.Boolean`
+
+## Capitolo 3
+### pagina 132, nome variabile
+Nel paragrafo "Creazione di un oggetto", ci si riferisce alla variabile `drJekill`, che però negli esempi è scritta correttamente come `drJekyll`.
+### pagina 150, nomi variabili
+La seguente riga di codice usa i nomi della variabili by1 e by2, mentre quelle corrette dichiarate in precedenza sono b1 e b2:
+
+`Console.WriteLine("{0} + {1} = {2}",by1, by2, somma);`
+### pagina 175, nome variabile
+L'istruzione seguente ha la variabile x scritta in maiuscolo:
+`X = -4; ` 
+
+L'esempio corretto è quindi:
+`x = -4`
+## Capitolo 6
+### pagina 236, nome metodo errato
+In fondo alla pagina viene definito un metodo `CambiaAltezza2`. Il nome corretto è `CambiaAltezza`.
