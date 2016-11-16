@@ -25,6 +25,17 @@ L'istruzione seguente ha la variabile x scritta in maiuscolo:
 
 L'esempio corretto è quindi:
 `x = -4`
+
 ## Capitolo 6
 ### pagina 236, nome metodo errato
 In fondo alla pagina viene definito un metodo `CambiaAltezza2`. Il nome corretto è `CambiaAltezza`.
+
+
+### pagina 239, array di parametri
+L'inizializzazione dell'array di double è errata, essendo assegnato ad una variabile int[] un array double[]:
+
+`int[] array=new double[] {1,2,3,4}; //errore`
+
+L'istruzione corretta è quindi:
+
+`double[] array=new double[] {1,2,3,4}; //errore`
