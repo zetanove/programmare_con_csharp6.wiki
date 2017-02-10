@@ -12,6 +12,10 @@ Nella tabella 2.5, il nome del tipo System.Booleano è errato. Correggere in:
 
 `System.Boolean`
 
+pagina 92
+paragrafo **Valori letterali per i caratteri**
+vi è un riferimento alla tabella 2.6, mentre quella corretta è tabella 2.7
+
 ## Capitolo 3
 ### pagina 132, nome variabile
 Nel paragrafo "Creazione di un oggetto", ci si riferisce alla variabile `drJekill`, che però negli esempi è scritta correttamente come `drJekyll`.
