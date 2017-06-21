@@ -23,7 +23,9 @@ Nel paragrafo "Creazione di un oggetto", ci si riferisce alla variabile `drJekil
 La seguente riga di codice usa i nomi della variabili by1 e by2, mentre quelle corrette dichiarate in precedenza sono b1 e b2:
 
 `Console.WriteLine("{0} + {1} = {2}",by1, by2, somma);`
-### pagina 175, nome variabile
+
+## Capitolo 4
+### pagina 175, paragrafo Operatori di Shift
 L'istruzione seguente ha la variabile x scritta in maiuscolo:
 `X = -4; ` 
 
