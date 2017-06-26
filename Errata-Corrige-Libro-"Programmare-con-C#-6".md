@@ -51,9 +51,16 @@ Nell'esempio di finalizzatore il carattere ~ va messo solo al metodo finalzizato
 L'esempio corretto è quindi:
 
 `class MiaClasse`
+
 `{`
+
 `  ~MiaClasse()`
+
 `  {`
+
 `    // logica del finalizzatore`
+
 `  }`
+
 `}`
+
