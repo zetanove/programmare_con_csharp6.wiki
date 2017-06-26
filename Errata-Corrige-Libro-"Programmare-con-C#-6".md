@@ -1,4 +1,4 @@
-In questa sezione sono riportate delle correzioni sulle varie parti del libro o precisazioni ove si rendessero necessarie.
+``In questa sezione sono riportate delle correzioni sulle varie parti del libro o precisazioni ove si rendessero necessarie.
 
 Ringrazio tutti i lettori che hanno segnalato gli errori, o che mi hanno inviato i loro suggerimenti e critiche, via mail o sulla pagina facebook dedicata al libro [https://www.facebook.com/programmare.con.csharp](https://www.facebook.com/programmare.con.csharp).
 
@@ -51,16 +51,10 @@ Nell'esempio di finalizzatore il carattere ~ va messo solo al metodo finalzizato
 L'esempio corretto è quindi:
 
 `class MiaClasse`
-
 `{`
-
-`  ~MiaClasse()`
-
-`  {`
-
-`    // logica del finalizzatore`
-
-`  }`
-
+  `~MiaClasse()`
+  `{`
+    `// logica del finalizzatore`
+  `}`
 `}`
 
