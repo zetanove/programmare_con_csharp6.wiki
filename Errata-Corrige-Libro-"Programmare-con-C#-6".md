@@ -50,10 +50,10 @@ L'istruzione corretta è quindi:
 Nell'esempio di finalizzatore il carattere ~ va messo solo al metodo finalzizatore, non alla classe. 
 L'esempio corretto è quindi:
 
-'class MiaClasse`
-'{`
-'  ~MiaClasse()`
-'  {`
-'    // logica del finalizzatore`
-'  }`
-'}`
+`class MiaClasse`
+`{`
+`  ~MiaClasse()`
+`  {`
+`    // logica del finalizzatore`
+`  }`
+`}`
