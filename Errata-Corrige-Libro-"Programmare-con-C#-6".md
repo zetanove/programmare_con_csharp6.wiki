@@ -29,13 +29,15 @@ La seguente riga di codice usa i nomi della variabili by1 e by2, mentre quelle c
 L'esempio di shift con << utilizza il tipo byte
 
 `byte i = 1; //0000 0001`
+
 `byte shift = i<<3; //0000 1000`
 
 ma provando a compilare restituisce un errore in quanto il risultato dell'operazione è un int.
 L'esempio corretto, riportato più avanti nel paragrafo, è con il tipo int al posto di byte:
 
-int i = 1;
-int shift = i<<3; //=8
+`int i = 1;`
+
+`int shift = i<<3; //=8`
 
 Nello stesso paragrafo, l'istruzione seguente ha la variabile x scritta in maiuscolo:
 `X = -4; ` 
