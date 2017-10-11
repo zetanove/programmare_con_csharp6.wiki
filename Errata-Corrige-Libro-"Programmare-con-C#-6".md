@@ -60,14 +60,14 @@ L'istruzione corretta è quindi:
 `double[] array=new double[] {1,2,3,4}; //errore`
 
 ### pagina 246, finalizzatori
-Nell'esempio di finalizzatore il carattere ~ va messo solo al metodo finalzizatore, non alla classe. 
+Nell'esempio di finalizzatore il carattere ~ va messo solo al metodo finalizzatore, non alla classe. 
 L'esempio corretto è quindi:
 
-`class MiaClasse`
-`{`
-  `~MiaClasse()`
-  `{`
-    `// logica del finalizzatore`
-  `}`
-`}`
+`class MiaClasse
+{
+  ~MiaClasse()
+  {
+    // logica del finalizzatore`
+  }
+}`
 
