@@ -67,7 +67,7 @@ L'esempio corretto è quindi:
 `{`
     `~MiaClasse()`
     `{`
-          `// logica del finalizzatore``
+          `// logica del finalizzatore`
     `}`
 `}`
 
